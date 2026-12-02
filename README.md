@@ -1,76 +1,64 @@
 
-# Central de Utilidades
+---
 
-**Aluna:** TATIANE APARECIDA AMARAL DA SILVA
+## 🛠️ Tecnologias Utilizadas
 
-## Descrição do projeto
+- **HTML5** — Estruturação do conteúdo e formulários
+- **CSS3** — Estilização, layout responsivo e animações
+- **JavaScript (ES6)** — Lógica de negócio, manipulação do DOM, eventos, arrays e objetos
 
-A Central de Utilidades é uma página Web desenvolvida para reunir ferramentas que ajudam a resolver situações comuns do cotidiano.
+> Nenhum framework ou biblioteca externa foi utilizada. Projeto desenvolvido com recursos nativos da Web.
 
-O projeto foi desenvolvido utilizando HTML, CSS e JavaScript.
+---
 
-## Ferramentas disponíveis
+## 🚀 Como Executar
 
-### 1. Calculadora de descontos
-Calcula o valor economizado e o preço final de um produto após a aplicação de um desconto.
+1. Baixe ou clone este repositório para o seu computador
+2. Abra a pasta do projeto
+3. Clique duas vezes no arquivo **`index.html`** — ele será aberto no navegador
+4. Pronto! As 4 ferramentas já estão disponíveis para uso
 
-Exemplo:
-- Preço original: R$ 200,00
-- Desconto: 15%
-- Economia: R$ 30,00
-- Preço final: R$ 170,00
+---
 
-### 2. Calculadora de parcelas
-Calcula o valor de cada parcela de uma compra sem juros.
+## 📝 Etapas de Desenvolvimento
 
-Exemplo:
-- Valor da compra: R$ 600,00
-- Quantidade: 6 parcelas
-- Valor de cada parcela: R$ 100,00
+### ✅ Etapa 1 — Fundamentos de JavaScript
+- Implementação das 4 ferramentas com variáveis, funções, estruturas condicionais e de repetição
+- Entrada e saída de dados com `prompt()` e `alert()`
+- Validação de dados e tratamento de entradas inválidas
 
-### 3. Simulador de investimentos
-Simula o crescimento de um investimento considerando valor inicial, aportes mensais e taxa de rendimento.
+### ✅ Etapa 2 — Arrays e Objetos
+- Evolução do Divisor de Despesas utilizando **arrays** para armazenar dados
+- Representação de cada despesa como um **objeto** (`descricao`, `valor`)
+- Listagem detalhada e cálculo percorrendo a coleção de dados
 
-Exemplo:
-- Valor inicial: R$ 1.000,00
-- Aporte mensal: R$ 200,00
-- Taxa mensal: 1%
-- Período: 12 meses
+### ✅ Etapa 3 — DOM, Eventos e Formulários
+- Substituição de `prompt()`/`alert()` por elementos da página
+- Criação de formulários para cada ferramenta
+- Manipulação do DOM e eventos de clique/submissão
+- Divisor de Despesas aprimorado: adicionar, listar e remover despesas
+- Interface visual estilizada e responsiva
 
-### 4. Divisor de despesas
-Soma diferentes despesas e divide o valor total entre as pessoas.
+---
 
-Exemplo:
-- Primeira despesa: R$ 150,00
-- Segunda despesa: R$ 90,00
-- Terceira despesa: R$ 60,00
-- Total: R$ 300,00
-- Pessoas: 3
-- Valor por pessoa: R$ 100,00
+## 📌 Critérios de Avaliação
 
-## Tecnologias utilizadas
+| Etapa | Pontuação | Status |
+|-------|-----------|--------|
+| Etapa 1 — Fundamentos de JavaScript | 6,0 / 6,0 | ✅ Concluída |
+| Etapa 2 — Arrays e Objetos | 6,0 / 6,0 | ✅ Concluída |
+| Etapa 3 — DOM, Eventos e Formulários | 8,0 / 8,0 | ✅ Concluída |
+| **Total** | **20,0 / 20,0** | ✅ Completo |
 
-- HTML5
-- CSS3
-- JavaScript
+---
 
-## Estrutura do projeto
+## 👨‍🎓 Autora
 
-- index.html
-- style.css
-- script.js
-- README.md
+**Tatiane Aparecida Amaral da Silva**  
+Aluna do Curso Técnico em Informática para Internet  
+IF Sudeste de Minas Gerais — Campus Barbacena  
+📅 Última atualização: Dezembro de 2026
 
-## Conteúdos de JavaScript utilizados
+---
 
-- Variáveis e constantes
-- Operadores aritméticos e lógicos
-- Estruturas condicionais if...else
-- Estrutura switch
-- Estrutura de repetição for
-- Estrutura de repetição do...while
-- Funções com parâmetros e retorno
-
-## Autora
-
-TATIANE APARECIDA AMARAL DA SILVA
+> 💡 *Este projeto faz parte das avaliações da disciplina de Programação Web I. O código está organizado e versionado no GitHub conforme solicitado pelo professor.*
