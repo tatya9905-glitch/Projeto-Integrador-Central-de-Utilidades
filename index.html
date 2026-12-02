@@ -1,75 +1,116 @@
-
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Central de Utilidades</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
 <body>
-
     <header>
-        <h1>Central de Utilidades</h1>
-        <p>Ferramentas práticas para facilitar os cálculos do dia a dia.</p>
+        <h1>🧰 Central de Utilidades</h1>
+        <p>Ferramentas práticas para o seu dia a dia</p>
     </header>
 
     <main>
-        <section class="apresentacao">
-            <h2>Bem-vindo(a)!</h2>
-            <p>
-                A Central de Utilidades reúne ferramentas que ajudam
-                a realizar cálculos de compras, investimentos e despesas.
-            </p>
-            <p><strong>Desenvolvido por: TATIANE APARECIDA AMARAL DA SILVA</strong></p>
+        <!-- CALCULADORA DE DESCONTOS -->
+        <section class="ferramenta">
+            <h2>💰 Calculadora de Descontos</h2>
+            <form id="formDescontos">
+                <div class="grupo-form">
+                    <label>Preço original do produto (R$):</label>
+                    <input type="number" id="precoOriginal" step="0.01" min="0" required>
+                </div>
+                <div class="grupo-form">
+                    <label>Percentual de desconto (%):</label>
+                    <input type="number" id="percentualDesconto" step="0.01" min="0" max="100" required>
+                </div>
+                <button type="submit">Calcular Desconto</button>
+            </form>
+            <div id="resultadoDescontos" class="resultado"></div>
         </section>
 
-        <section>
-            <h2>Nossas ferramentas</h2>
-
-            <div class="container">
-
-                <div class="cartao">
-                    <h3>Calculadora de Descontos</h3>
-                    <p>Calcule o desconto e o preço final de um produto.</p>
-                    <button onclick="executarFerramenta(1)">
-                        Calcular desconto
-                    </button>
+        <!-- CALCULADORA DE PARCELAS -->
+        <section class="ferramenta">
+            <h2>📦 Calculadora de Parcelas</h2>
+            <form id="formParcelas">
+                <div class="grupo-form">
+                    <label>Valor total da compra (R$):</label>
+                    <input type="number" id="valorTotalCompra" step="0.01" min="0" required>
                 </div>
-
-                <div class="cartao">
-                    <h3>Calculadora de Parcelas</h3>
-                    <p>Descubra o valor de cada parcela de uma compra.</p>
-                    <button onclick="executarFerramenta(2)">
-                        Calcular parcelas
-                    </button>
+                <div class="grupo-form">
+                    <label>Quantidade de parcelas:</label>
+                    <input type="number" id="qtdParcelas" min="1" max="60" required>
                 </div>
+                <button type="submit">Calcular Parcelas</button>
+            </form>
+            <div id="resultadoParcelas" class="resultado"></div>
+        </section>
 
-                <div class="cartao">
-                    <h3>Simulador de Investimentos</h3>
-                    <p>Simule o crescimento de um investimento.</p>
-                    <button onclick="executarFerramenta(3)">
-                        Simular investimento
-                    </button>
+        <!-- SIMULADOR DE INVESTIMENTOS -->
+        <section class="ferramenta">
+            <h2>📈 Simulador de Investimentos</h2>
+            <form id="formInvestimentos">
+                <div class="grupo-form">
+                    <label>Valor inicial (R$):</label>
+                    <input type="number" id="valorInicial" step="0.01" min="0" required>
                 </div>
-
-                <div class="cartao">
-                    <h3>Divisor de Despesas</h3>
-                    <p>Some despesas e divida o valor entre pessoas.</p>
-                    <button onclick="executarFerramenta(4)">
-                        Dividir despesas
-                    </button>
+                <div class="grupo-form">
+                    <label>Aporte mensal (R$):</label>
+                    <input type="number" id="aporteMensal" step="0.01" min="0" required>
                 </div>
+                <div class="grupo-form">
+                    <label>Taxa de rendimento mensal (%):</label>
+                    <input type="number" id="taxaRendimento" step="0.01" min="0" required>
+                </div>
+                <div class="grupo-form">
+                    <label>Período em meses:</label>
+                    <input type="number" id="periodoMeses" min="1" required>
+                </div>
+                <button type="submit">Simular Investimento</button>
+            </form>
+            <div id="resultadoInvestimentos" class="resultado"></div>
+        </section>
 
+        <!-- DIVISOR DE DESPESAS -->
+        <section class="ferramenta">
+            <h2>🧾 Divisor de Despesas</h2>
+            
+            <div class="cadastro-despesa">
+                <h3>Adicionar Despesa</h3>
+                <div class="grupo-form">
+                    <label>Descrição:</label>
+                    <input type="text" id="descricaoDespesa" placeholder="Ex: Supermercado">
+                </div>
+                <div class="grupo-form">
+                    <label>Valor (R$):</label>
+                    <input type="number" id="valorDespesa" step="0.01" min="0">
+                </div>
+                <button id="btnAdicionarDespesa">➕ Adicionar Despesa</button>
             </div>
+
+            <h3>Lista de Despesas</h3>
+            <div id="listaDespesas" class="lista-itens">
+                <p class="vazio">Nenhuma despesa cadastrada ainda.</p>
+            </div>
+
+            <div class="divisao">
+                <div class="grupo-form">
+                    <label>Quantidade de pessoas:</label>
+                    <input type="number" id="qtdPessoas" min="1" value="1">
+                </div>
+                <button id="btnCalcularDivisao">🧮 Calcular Divisão</button>
+            </div>
+
+            <div id="resultadoDespesas" class="resultado"></div>
         </section>
     </main>
 
     <footer>
-        <p>Projeto Integrador - Programação Web</p>
-        <p>TATIANE APARECIDA AMARAL DA SILVA</p>
+        <p>Projeto Integrador — Técnico em Informática para Internet | IF Sudeste MG — Campus Barbacena</p>
+        <p>Desenvolvido para a disciplina de Programação Web I — Prof. Fábio Ferreira</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
